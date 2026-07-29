@@ -1,39 +1,38 @@
 import type { CSSProperties } from 'react'
 
 export const editableRootStyle = {
-  // Yelp-style system: clean white surfaces, signature red accent, hairline
-  // gray borders, near-black text. Flat (no gradients), generous and premium.
+  // Clean white surfaces, orange/amber accent, dark navy footer.
   '--slot4-page-bg': '#ffffff',
   '--slot4-page-text': '#1a1a1a',
-  '--slot4-panel-bg': '#f7f7f7',
+  '--slot4-panel-bg': '#f5f5f5',
   '--slot4-surface-bg': '#ffffff',
-  '--slot4-muted-text': '#6b6b6b',
+  '--slot4-muted-text': '#666666',
   '--slot4-soft-muted-text': '#999999',
-  '--slot4-accent': '#d32323',
-  '--slot4-accent-fill': '#d32323',
-  '--slot4-accent-soft': '#fdecec',
+  '--slot4-accent': '#E8961E',
+  '--slot4-accent-fill': '#E8961E',
+  '--slot4-accent-soft': '#fef3e0',
   '--slot4-on-accent': '#ffffff',
-  '--slot4-dark-bg': '#1a1a1a',
+  '--slot4-dark-bg': '#1a2332',
   '--slot4-dark-text': '#ffffff',
   '--slot4-media-bg': '#eeeeee',
   '--slot4-cream': '#ffffff',
-  '--slot4-warm': '#f7f7f7',
+  '--slot4-warm': '#f9f9f9',
   '--slot4-lavender': '#ffffff',
-  '--slot4-gray': '#f7f7f7',
+  '--slot4-gray': '#f5f5f5',
   '--slot4-body-gradient': 'none',
   '--editable-page-bg': '#ffffff',
   '--editable-page-text': '#1a1a1a',
-  '--editable-container': '1500px',
-  '--editable-border': '#e6e6e6',
+  '--editable-container': '1260px',
+  '--editable-border': '#e0e0e0',
   '--editable-nav-bg': '#ffffff',
   '--editable-nav-text': '#1a1a1a',
-  '--editable-nav-active': '#d32323',
+  '--editable-nav-active': '#E8961E',
   '--editable-nav-active-text': '#ffffff',
-  '--editable-cta-bg': '#d32323',
+  '--editable-cta-bg': '#E8961E',
   '--editable-cta-text': '#ffffff',
   '--editable-search-bg': '#ffffff',
-  '--editable-footer-bg': '#ffffff',
-  '--editable-footer-text': '#1a1a1a',
+  '--editable-footer-bg': '#1a2332',
+  '--editable-footer-text': '#ffffff',
 } as CSSProperties
 
 export const editablePalette = {
@@ -83,17 +82,17 @@ export const editableDesignContract = {
     body: 'text-base leading-relaxed',
   },
   surface: {
-    card: `rounded-xl border ${editablePalette.border} ${editablePalette.surfaceBg} ${editablePalette.shadow}`,
-    soft: `rounded-xl border ${editablePalette.border} ${editablePalette.panelBg}`,
-    dark: `rounded-xl ${editablePalette.darkBg} ${editablePalette.darkText} ${editablePalette.shadowStrong}`,
+    card: `rounded-lg border ${editablePalette.border} ${editablePalette.surfaceBg} ${editablePalette.shadow}`,
+    soft: `rounded-lg border ${editablePalette.border} ${editablePalette.panelBg}`,
+    dark: `rounded-lg ${editablePalette.darkBg} ${editablePalette.darkText} ${editablePalette.shadowStrong}`,
   },
   button: {
-    primary: `inline-flex items-center justify-center gap-2 rounded-lg bg-[var(--slot4-accent-fill)] px-6 py-3 text-sm font-bold tracking-[0.01em] text-[var(--slot4-on-accent)] transition duration-200 hover:brightness-95 active:scale-[0.98]`,
+    primary: `inline-flex items-center justify-center gap-2 rounded-md bg-[var(--slot4-accent-fill)] px-6 py-3 text-sm font-bold tracking-[0.01em] text-[var(--slot4-on-accent)] transition duration-200 hover:brightness-95 active:scale-[0.98]`,
     secondary: `inline-flex items-center justify-center gap-2 rounded-lg border border-[var(--editable-border)] bg-[var(--slot4-surface-bg)] px-6 py-3 text-sm font-bold tracking-[0.01em] text-[var(--slot4-page-text)] transition duration-200 hover:border-[var(--slot4-accent)] hover:text-[var(--slot4-accent)] active:scale-[0.98]`,
     accent: `inline-flex items-center justify-center gap-2 rounded-lg ${editablePalette.accentBg} px-6 py-3 text-sm font-bold text-[var(--slot4-on-accent)] transition duration-200 hover:brightness-95 active:scale-[0.98]`,
   },
   media: {
-    frame: `relative overflow-hidden rounded-xl ${editablePalette.mediaBg}`,
+    frame: `relative overflow-hidden rounded-lg ${editablePalette.mediaBg}`,
     ratio: 'aspect-[2/3]',
   },
   motion: {

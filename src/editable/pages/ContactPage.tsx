@@ -59,7 +59,7 @@ export default function ContactPage() {
             <p className={`mt-5 max-w-2xl text-sm leading-8 ${tone.muted}`}>{pagesContent.contact.description}</p>
             <div className="mt-8 space-y-4">
               {lanes.map((lane) => (
-                <div key={lane.title} className={`rounded-sm p-5 ${tone.soft}`}>
+                <div key={lane.title} className={`rounded-lg p-5 ${tone.soft}`}>
                   <lane.icon className="h-5 w-5 text-[var(--slot4-accent)]" />
                   <h2 className="editable-display mt-3 text-xl font-semibold">{lane.title}</h2>
                   <p className={`mt-2 text-sm leading-7 ${tone.muted}`}>{lane.body}</p>
@@ -68,7 +68,7 @@ export default function ContactPage() {
             </div>
           </div>
 
-          <div className={`rounded-sm p-7 ${tone.panel}`}>
+          <div className={`rounded-lg p-7 ${tone.panel}`}>
             <h2 className="editable-display text-2xl font-semibold">{pagesContent.contact.formTitle}</h2>
             <EditableContactLeadForm />
           </div>

@@ -112,7 +112,7 @@ export const visualPresets = {
 
 export const visualSystem = {
   productKind: slot4BrandConfig.productKind,
-  recommendedPreset: 'tech-directory',
+  recommendedPreset: 'editorial-paper',
   radius: {
     sm: '0.75rem',
     md: '1.25rem',
@@ -121,7 +121,7 @@ export const visualSystem = {
   },
   motion: {
     pageLoad: 'animate-in fade-in slide-in-from-bottom-4 duration-700',
-    cardHover: 'transition duration-500 hover:-translate-y-1.5 hover:shadow-2xl',
+    cardHover: 'transition duration-500 hover:-translate-y-1 hover:shadow-2xl',
     softHover: 'transition duration-300 hover:opacity-85',
     reduceMotionSafe: 'motion-reduce:transform-none motion-reduce:transition-none',
   },
