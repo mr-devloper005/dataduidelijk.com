@@ -3,48 +3,48 @@ import { slot4BrandConfig } from '@/editable/theme/brand.config'
 export const pagesContent = {
   home: {
     metadata: {
-      title: 'Stories, visuals, and discoverable content',
-      description: 'Explore articles, images, listings, and curated posts through a cleaner reading-first experience.',
-      openGraphTitle: 'Stories, visuals, and discoverable content',
-      openGraphDescription: 'Discover articles, visual posts, and connected content through a calmer reading-first experience.',
-      keywords: ['story platform', 'article site', 'visual content', 'content discovery'],
+      title: 'Helpful Articles, Smart Guides & Useful Knowledge',
+      description: 'Explore expert articles, practical guides, and useful insights across topics that matter to you.',
+      openGraphTitle: 'Helpful Articles, Smart Guides & Useful Knowledge',
+      openGraphDescription: 'Discover expert articles, practical guides, and useful knowledge through a clean and focused reading experience.',
+      keywords: ['knowledge platform', 'expert articles', 'guides', 'insights'],
     },
     hero: {
-      badge: 'Latest stories and visuals',
-      title: ['A thoughtful home for', 'stories, visuals, and discovery.'],
-      description: 'Explore fresh articles, image-led posts, and discoverable content across the platform through a calmer and clearer browsing experience.',
-      primaryCta: { label: 'Read latest stories', href: '/article' },
-      secondaryCta: { label: 'Explore visuals', href: '/image' },
-      searchPlaceholder: 'Search stories, visuals, listings, and more',
+      badge: 'Knowledge. Connected.',
+      title: ['Discover Expert Articles,', 'Guides & Insights'],
+      description: 'Explore helpful articles, practical guides, and expert insights across topics that matter to you.',
+      primaryCta: { label: 'Read latest articles', href: '/article' },
+      secondaryCta: { label: 'Explore topics', href: '/image' },
+      searchPlaceholder: 'Search articles, guides, and topics...',
       focusLabel: 'Focus',
-      featureCardBadge: 'latest cover rotation',
-      featureCardTitle: 'Latest posts shape the visual identity of the homepage.',
-      featureCardDescription: 'Recent images and stories stay at the center of the experience without changing any core platform behavior.',
+      featureCardBadge: 'Featured content',
+      featureCardTitle: 'Fresh articles and guides keep the homepage relevant and up to date.',
+      featureCardDescription: 'Recent articles and insights stay at the center of the experience, helping you discover what matters most.',
     },
     intro: {
       badge: 'About the platform',
-      title: 'Built for reading, browsing, and connecting different kinds of content.',
+      title: 'A knowledge hub built for reading, learning, and discovering useful content.',
       paragraphs: [
-        'This site brings together article-style reading, visual browsing, and structured discovery so visitors can move naturally between different content types.',
-        'Instead of separating stories, visuals, and supporting resources into disconnected surfaces, the platform keeps them connected in one place with consistent navigation and easier exploration.',
-        'Whether someone starts with a story, an image-led post, a listing, or a resource page, they can keep discovering related content without friction.',
+        'Dataduidelijk brings together expert articles, practical guides, and structured knowledge so visitors can explore topics naturally and find what they need.',
+        'Instead of scattering content across disconnected pages, the platform keeps articles, guides, and supporting resources connected in one place with consistent navigation and easier exploration.',
+        'Whether you start with an article, a guide, a business listing, or a resource page, you can keep discovering related content without friction.',
       ],
       sideBadge: 'At a glance',
       sidePoints: [
-        'Reading-first homepage with stronger emphasis on stories and imagery.',
-        'Connected sections for articles, visuals, listings, and supporting resources.',
-        'Cleaner browsing rhythm designed to make exploration feel easier.',
+        'Reading-first homepage with stronger emphasis on articles and expert content.',
+        'Connected sections for articles, guides, listings, and supporting resources.',
+        'Clean browsing rhythm designed to make exploration feel easier.',
         'Lightweight interactions that keep the experience fast and readable.',
       ],
       primaryLink: { label: 'Browse articles', href: '/article' },
-      secondaryLink: { label: 'See visuals', href: '/image' },
+      secondaryLink: { label: 'See guides', href: '/image' },
     },
     cta: {
       badge: 'Start exploring',
-      title: 'Explore articles, visuals, and resources through one connected experience.',
-      description: 'Move between articles, image-led posts, listings, and resources through one clearer and more connected visual system.',
+      title: 'Explore articles, guides, and resources through one connected experience.',
+      description: 'Move between articles, guides, listings, and resources through one clear and focused knowledge platform.',
       primaryCta: { label: 'Browse Articles', href: '/article' },
-      secondaryCta: { label: 'Contact Sales', href: '/contact' },
+      secondaryCta: { label: 'Contact Us', href: '/contact' },
     },
     taskSection: {
       heading: 'Latest {label}',
@@ -53,11 +53,11 @@ export const pagesContent = {
   },
   about: {
     badge: 'Our Story',
-    title: 'A calmer, clearer way to explore content.',
-    description: `${slot4BrandConfig.siteName} is built to make long-form reading, visual discovery, and supporting resources feel like one unified experience.`,
+    title: 'About Dataduidelijk',
+    description: `${slot4BrandConfig.siteName} is built to make expert articles, practical guides, and useful knowledge easy to find and enjoy in one unified experience.`,
     paragraphs: [
-      'Instead of splitting everything into disconnected pages, the platform keeps related content easy to move through and easy to understand.',
-      'Whether someone starts with an article, listing, image post, or resource page, they can continue exploring without losing context.',
+      'Instead of splitting content into disconnected pages, the platform keeps related articles, guides, and resources easy to navigate and understand.',
+      'Whether you start with an article, listing, guide, or resource page, you can continue exploring without losing context.',
     ],
     values: [
       {
@@ -65,8 +65,8 @@ export const pagesContent = {
         description: 'We prioritize clarity, pacing, and structure so people can read, browse, and discover without noise.',
       },
       {
-        title: 'Connected content surfaces',
-        description: 'Articles, visual posts, listings, resources, and profiles stay connected so discovery feels natural across the site.',
+        title: 'Connected knowledge',
+        description: 'Articles, guides, listings, resources, and profiles stay connected so discovery feels natural across the site.',
       },
       {
         title: 'Simple and trustworthy',
@@ -76,19 +76,19 @@ export const pagesContent = {
   },
   contact: {
     eyebrow: `Contact ${slot4BrandConfig.siteName}`,
-    title: 'A support page that matches the product, not a generic contact form.',
-    description: 'Tell us what you are trying to publish, fix, or launch. We will route it through the right lane instead of forcing every request into the same support bucket.',
+    title: 'Get in touch with our team.',
+    description: 'Have a question, suggestion, or want to contribute? Send us a message and we will get back to you as soon as possible.',
     formTitle: 'Send a message',
   },
 
   search: {
     metadata: {
       title: 'Search',
-      description: 'Search posts, topics, categories, and content across the site.',
+      description: 'Search articles, guides, topics, and content across the site.',
     },
     hero: {
       badge: 'Search the archive',
-      title: 'Find stories, listings, visuals, and resources faster.',
+      title: 'Find articles, guides, listings, and resources faster.',
       description: 'Use keywords, categories, and content types to discover posts from every active section of the site.',
       placeholder: 'Search by keyword, topic, category, or title',
     },
@@ -117,7 +117,7 @@ export const pagesContent = {
     login: {
       metadataDescription: 'Login page for this site.',
       badge: 'Member access',
-      title: 'Welcome back to your publishing space.',
+      title: 'Welcome back to your account.',
       description: 'Login to continue browsing, managing submissions, and creating new content from your account.',
       formTitle: 'Login',
       submitLabel: 'Continue',
@@ -128,7 +128,7 @@ export const pagesContent = {
     signup: {
       metadataDescription: 'Signup page for this site.',
       badge: 'Site access',
-      title: 'Create your account and start publishing.',
+      title: 'Create your account and start contributing.',
       description: 'Create an account to access the publishing workspace, save details, and submit content through the site.',
       formTitle: 'Create account',
       submitLabel: 'Create account',
