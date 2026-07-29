@@ -11,12 +11,12 @@ export type TaskPageVoice = {
 
 export const taskPageVoices = {
   article: {
-    eyebrow: 'Reading desk',
-    headline: 'Long-form articles with a calmer editorial rhythm.',
-    description: 'Use this page for essays, guides, explainers, and story-led posts. The layout should feel like a publication, not a directory.',
+    eyebrow: 'Articles',
+    headline: 'Expert Articles & In-Depth Guides',
+    description: 'Discover well-researched articles, how-to guides, and expert insights across a wide range of topics.',
     filterLabel: 'Choose article topic',
     secondaryNote: 'Reading surfaces need space, hierarchy, and fewer distractions.',
-    chips: ['Editorial pacing', 'Topic filters', 'Long-read friendly'],
+    chips: ['How-To Guides', 'Expert Insights', 'Industry News', 'Best Practices'],
   },
   classified: {
     eyebrow: 'Notice board',
@@ -52,11 +52,11 @@ export const taskPageVoices = {
   },
   listing: {
     eyebrow: 'Business directory',
-    headline: 'Business listings built for discovery and comparison.',
-    description: 'Listing pages should behave like a directory with trust cues, metadata, and a practical search rhythm.',
+    headline: 'Business Directory & Local Services',
+    description: 'Find and compare trusted businesses, services, and local companies in your area.',
     filterLabel: 'Filter business category',
     secondaryNote: 'Prioritize comparison, location, and direct action paths.',
-    chips: ['Directory', 'Compare', 'Business discovery'],
+    chips: ['Local Business', 'Services', 'Reviews', 'Contact Info'],
   },
   image: {
     eyebrow: 'Visual gallery',
