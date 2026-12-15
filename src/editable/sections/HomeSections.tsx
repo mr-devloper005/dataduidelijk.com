@@ -79,16 +79,6 @@ function dedupePosts(posts: SitePost[]) {
 }
 
 /* Helper: format date for display */
-function formatDate(post: SitePost) {
-  const raw = post.publishedAt || post.createdAt
-  if (!raw) return ''
-  try {
-    return new Date(raw).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
-  } catch {
-    return ''
-  }
-}
-
 /* Helper: get author name */
 function authorOf(post: SitePost) {
   const content = post?.content && typeof post.content === 'object' ? (post.content as Record<string, unknown>) : {}
@@ -115,11 +105,6 @@ function OverlayPostCard({ post, href, size = 'small' }: { post: SitePost; href:
           <h3 className={`font-bold leading-tight text-white ${isLarge ? 'text-xl sm:text-2xl lg:text-3xl' : 'text-sm sm:text-base'}`}>
             {post.title}
           </h3>
-          <div className={`mt-1.5 flex items-center gap-2 ${isLarge ? 'text-sm' : 'text-xs'} text-white/70`}>
-            <span>{formatDate(post)}</span>
-            {formatDate(post) && <span>-</span>}
-            <span>{authorOf(post)}</span>
-          </div>
         </div>
       </div>
     </Link>
@@ -154,11 +139,6 @@ function CategoryBlock({ title, posts, primaryTask, primaryRoute }: { title: str
               {categoryOf(featured) || title}
             </span>
             <h3 className="text-lg font-bold leading-tight text-white sm:text-xl">{featured.title}</h3>
-            <div className="mt-1.5 flex items-center gap-2 text-xs text-white/70">
-              <span>{formatDate(featured)}</span>
-              {formatDate(featured) && <span>-</span>}
-              <span>{authorOf(featured)}</span>
-            </div>
           </div>
         </div>
       </Link>
@@ -173,7 +153,6 @@ function CategoryBlock({ title, posts, primaryTask, primaryRoute }: { title: str
               <h4 className="line-clamp-2 text-sm font-bold leading-snug text-[var(--slot4-page-text)] group-hover:text-[var(--slot4-accent)]">
                 {post.title}
               </h4>
-              <span className="mt-1 block text-xs text-[var(--slot4-muted-text)]">{formatDate(post)}</span>
             </div>
           </Link>
         ))}
@@ -298,7 +277,6 @@ function EditorsChoiceSidebar({ posts, primaryTask, primaryRoute }: { posts: Sit
               <h4 className="line-clamp-2 text-sm font-bold leading-snug text-[var(--slot4-page-text)] group-hover:text-[var(--slot4-accent)]">
                 {post.title}
               </h4>
-              <span className="mt-1 block text-xs text-[var(--slot4-muted-text)]">{formatDate(post)}</span>
             </div>
           </Link>
         ))}
